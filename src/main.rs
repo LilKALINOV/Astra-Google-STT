@@ -68,7 +68,7 @@ async fn google_transcribe_chunk(
     }
 
     let client = Client::new();
-    let url = "http://www.google.com/speech-api/v2/recognize";
+    let url = "https://www.google.com/speech-api/v2/recognize";
 
     let key_value = cfg.api_key.trim();
     let (key, key_label) = if key_value.is_empty() {
